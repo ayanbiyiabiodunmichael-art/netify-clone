@@ -1,0 +1,304 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.picture-skye img{
+    width: 100%;
+    height: 300px;
+}
+
+.picture2 img{
+    width: 100%;
+    height: 350px;
+    position: absolute;
+    top: 7px;
+}
+
+.road img{
+    width: 100%;
+    height: 160px;
+}
+
+.lamps{
+    background-color: #313030;
+    width: 100%;
+    height: 70px;
+}
+
+.roads img{
+    width: 100%;
+    height: 160px;
+}
+
+.birds img{
+    width: 200px;
+    position: absolute;
+    top: 1px;
+    left: 480px;
+}
+
+.bird img{
+    width: 200px;
+    position: absolute;
+    top: 1px;
+    right: 300px;
+}
+
+.aeroplane img{
+    width: 400px;
+    position: absolute;
+    top: 5px;
+    right: 0px;
+    animation: aeroplane 1.5s linear 1s infinite;
+}
+
+@keyframes aeroplane {
+    from{
+        transform: translate(, 0px);
+    }
+    to{
+        transform: translate( -1200px, 0px);
+    }
+}
+
+.helicopter img{
+    width: 200px;
+    position: absolute;
+    top: 50px;
+    right: 1px;
+    animation: helicopter 3s linear 1s infinite;
+}
+
+@keyframes helicopter {
+    from{
+        transform: translate(, 0px);
+    }
+    to{
+        transform: translate( -1500px, 0px);
+    }
+}
+
+.woman img{
+    width: 120px;
+    position: absolute;
+    top: 200px;
+    left: 0px;
+    animation: woman 8s linear 1s infinite;
+}
+
+@keyframes woman {
+    from{
+        transform: translate(, 0px);
+    }
+    to{
+        transform: translate( 1500px, 0px);
+    }
+}
+
+.man img{
+    width: 120px;
+    position: absolute;
+    top: 200px;
+    right: 0px;
+    animation: man 10s linear 1s infinite;
+}
+
+@keyframes man {
+    from{
+        transform: translate( 0px, 0px);
+    }
+    to{
+        transform: translate( -1500px, 0px);
+    }
+
+}
+
+.okada img{
+    width: 120px;
+    position: absolute;
+    top: 280px;
+    right: 0px;
+    animation: okada 5s linear 1s infinite;
+}
+
+@keyframes okada {
+    from{
+        transform: translate( 0px, 0px);
+    }
+    to{
+        transform: translate( -1500px, 0px);
+    }
+
+}
+
+.taxi1 img{
+    width: 180px;
+    position: absolute;
+    top: 260px;
+    right: 0px;
+    animation: taxi1 7s linear 1s infinite;
+}
+
+@keyframes taxi1 {
+    from{
+        transform: translate( 0px, 0px);
+    }
+    to{
+        transform: translate( -1500px, 0px);
+    }
+
+}
+
+.van img{
+    width: 180px;
+    position: absolute;
+    top: 310px;
+    right: 0px;
+    animation: van 3s linear 1s infinite;
+}
+
+@keyframes van {
+    from{
+        transform: translate( 0px, 0px);
+    }
+    to{
+        transform: translate( -1500px, 0px);
+    }
+
+}
+
+.lamp1 img{
+    width: 80px;
+    position: absolute;
+    top: 390px;
+    left: 140px;
+}
+
+.lamp2 img{
+    width: 180px;
+    position: absolute;
+    top: 355px;
+    left: 230px;
+}
+
+.lamp3 img{
+    width: 80px;
+    position: absolute;
+    top: 390px;
+    left: 550px;
+}
+
+.lamp4 img{
+    width: 80px;
+    position: absolute;
+    top: 390px;
+    right: 550px;
+}
+
+.lamp5 img{
+    width: 80px;
+    position: absolute;
+    top: 390px;
+    right: 300px;
+}
+
+.lamp6 img{
+    width: 180px;
+    position: absolute;
+    top: 355px;
+    right: 140px;
+}
+
+.lamp7 img{
+    width: 80px;
+    position: absolute;
+    top: 390px;
+    right: 60px;
+}
+
+.super-car img{
+    width: 160px;
+    position: absolute;
+    top: 550px;
+    left: 0px;
+    animation: supercar 1s linear 1s infinite;
+}
+
+@keyframes supercar {
+    from{
+        transform: translate( 0px, 0px);
+    }
+    to{
+        transform: translate( 1500px, 0px);
+    }
+
+}
+
+.bicycle img{
+    width: 95px;
+    position: absolute;
+    top: 600px;
+    left: 0px;
+    animation: cycle 7s linear 1s infinite;
+}
+
+@keyframes cycle {
+    from{
+        transform: translate( 0px, 0px);
+    }
+    to{
+        transform: translate( 1500px, 0px);
+    }
+
+}
+
+.taxi2 img{
+    width: 160px;
+    position: absolute;
+    top: 600px;
+    left: 0px;
+    animation: taxi2 4s linear 1s infinite;
+}
+
+@keyframes taxi2 {
+    from{
+        transform: translate( 0px, 0px);
+    }
+    to{
+        transform: translate( 1500px, 0px);
+    }
+
+}
+
+.truck img{
+    width: 180px;
+    position: absolute;
+    top: 550px;
+    left: 0px;
+    animation: truck 5s linear 1s infinite;
+}
+
+@keyframes truck {
+    from{
+        transform: translate( 0px, 0px);
+    }
+    to{
+        transform: translate( 1500px, 0px);
+    }
+
+}
+
+
+@media (min-width:0px) and (max-width:480px)  {
+    img {
+        width: 100%;
+    }
+}
+
+@media (min-width:481px) and (max-width:768) {
+    img {
+        width: 100%;
+    }
+}
